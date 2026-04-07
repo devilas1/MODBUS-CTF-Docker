@@ -1,0 +1,9 @@
+version: "3.8"
+
+services:
+  color-mixing-ctf:
+    build: .
+    container_name: color-mixing-ctf
+    ports:
+      - "502:502"
+    restart: unless-stopped
